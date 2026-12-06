@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "test:parabank": "playwright test tests/parabank/specs --config=playwright.para-bank.config.ts",
+    "test:parabank:static": "USER_PROFILE=static playwright test tests/parabank/specs --config=playwright.para-bank.config.ts",
+    "test:parabank:dynamic": "USER_PROFILE=dynamic playwright test tests/parabank/specs --config=playwright.para-bank.config.ts",
+    "test:parabank:unique": "USER_PROFILE=unique playwright test tests/parabank/specs --config=playwright.para-bank.config.ts",
+    "test:parabank:ui": " playwright test tests/parabank/specs --config=playwright.para-bank.config.ts --ui",
+    "test:parabank:headed": "playwright test tests/parabank/specs --config=playwright.para-bank.config.ts --headed",
+    "test:parabank:workers": "playwright test tests/parabank/specs --config=playwright.para-bank.config.ts --workers=1",
+    "test:parabank:project": "playwright test tests/parabank/specs --config=playwright.para-bank.config.ts --project=para-bank-chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  }
+}
